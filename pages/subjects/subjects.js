@@ -111,7 +111,7 @@ async function loadSubjets(){
                     <span class="progress-fill" style="width: ${subject.progress}%;"></span>
                   </div>
                   <div class="view-all">
-                    <a href="../task.html">View all</a>
+                    <a href="../tasks/tasks.html">View all</a>
                   </div>
                 `;
                 subjectSec.appendChild(subjectDiv);
